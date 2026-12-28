@@ -19,7 +19,6 @@
 
 declare const Navigo: any;
 declare var alasql: typeof alasql;
-declare const go: any;
 declare const Highcharts: any;
 declare const $: any;
 var data;

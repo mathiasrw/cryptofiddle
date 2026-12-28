@@ -2,7 +2,6 @@
 	"name": "cryptofiddle",
 	"version": "4.0.1",
 	"description": "How did your crypto-coins perform?",
-	"main": "index.html",
 	"scripts": {
 		"test": "echo 'No test implemented'",
 		"build": "parcel build src/index.html --public-url '/'",
@@ -15,22 +14,28 @@
 	"author": "mathiasrw",
 	"license": "MIT",
 	"dependencies": {
-		"alasql": "^0.4.5",
-		"highcharts": "^6.0.4",
-		"jquery": "^3.2.1",
+		"alasql": "^4.23.5",
+		"highcharts": "^13.1.1",
+		"jquery": "^3.7.1",
 		"navigo": "^7.0.0",
-		"pubsubway": "^0.21.0",
 		"r2": "^2.0.0"
 	},
 	"devDependencies": {
-		"node-sass": "^4.7.2",
-		"parcel-bundler": "^1.8.1",
-		"posthtml-md": "git+https://github.com/mathiasrw/posthtml-md.git",
-		"prettier": "github:prettier/prettier",
+		"@parcel/transformer-sass": "^2.16.4",
+		"parcel": "^2.16.4",
+		"path-browserify": "^1.0.1",
+		"prettier": "^1.19.1",
+		"process": "^0.11.10",
 		"purecss": "^1.0.0",
-		"rexreplace": "^3.0.1",
-		"shx": "^0.2.2",
+		"rexreplace": "^7.1.16",
+		"shx": "^0.4.0",
 		"typescript": "^2.6.2"
+	},
+	"resolutions": {
+		"@lezer/lr": "1.4.13"
+	},
+	"@parcel/transformer-css": {
+		"errorRecovery": true
 	},
 	"prettier": {
 		"useTabs": true,
