@@ -10,8 +10,7 @@ declare global {
     var Navigo: any;
 }*/
 
-Highcharts = require('highcharts/highstock');
-Navigo = require('navigo');
-$ = require('jquery');
-alasql = require('alasql');
-go = require('pubsubway');
+window.Highcharts = require('highcharts/highstock');
+window.Navigo = require('navigo');
+window.$ = require('jquery');
+window.alasql = require('alasql');
